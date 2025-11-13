@@ -1,0 +1,17 @@
+{
+  "extends": "./tsconfig.legacy.json",
+  "compilerOptions": {
+    "baseUrl": "./",
+    "outDir": "./_next",
+    "jsx": "preserve",
+    "noEmit": true,
+    "incremental": true,
+    "plugins": [
+      {
+        "transform": "@zerollup/ts-transform-paths"
+      }
+    ]
+  },
+  "include": ["__mocks__", "stories", "typings", "src", "scripts", ".next/types/**/*.ts",],
+  "exclude": ["node_modules"]
+}

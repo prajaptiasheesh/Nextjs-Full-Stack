@@ -1,0 +1,14 @@
+{
+  "extends": "./tsconfig.json",
+  // NOTE: ttsc and tsc both treat `excludes`, `baseUrl` and `outDir` as relative regardless of glob
+  // use `yarn ttsc --showConfig` to validate the config is as you expect
+  "exclude": [
+    "node_modules",
+    "**/node_modules/**",
+    "**/__test__/**",
+    "**/__tests__/**",
+    "**/__mock__/**",
+    "**/__mocks__/**",
+    "**/*.e2e.ts"
+  ]
+}

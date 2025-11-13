@@ -1,0 +1,50 @@
+
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "type": "node",
+            "request": "launch",
+            "name": "Debug Program",
+            "skipFiles": [
+                "<node_internals>/**"
+            ],
+            "program": "${workspaceFolder}/server.js",
+            "outFiles": [
+                "${workspaceFolder}/**/*.js"
+            ]
+        },
+        // {
+        //     "name": "Next.js: debug server-side",
+        //     "type": "node-terminal",
+        //     "request": "launch",
+        //     "command": "npm run start"
+        // },
+        // {
+        //     "name": "Next.js: debug server-side",
+        //     "type": "node-terminal",
+        //     "request": "launch",
+        //     "command": "npm run start:prod"
+        // },
+        // {
+        //     "name": "Next.js: debug client-side",
+        //     "type": "chrome",
+        //     "request": "launch",
+        //     "url": "http://localhost:4000",
+        //     "webRoot": "${workspaceFolder}",
+        // },
+        // {
+        //     "name": "Next.js: debug client-side (Firefox)",
+        //     "type": "firefox",
+        //     "request": "launch",
+        //     "url": "http://localhost:4000",
+        //     "reAttach": true,
+        //     "pathMappings": [
+        //         {
+        //             "url": "webpack://_N_E",
+        //             "path": "${workspaceFolder}"
+        //         }
+        //     ]
+        // }
+    ]
+}
